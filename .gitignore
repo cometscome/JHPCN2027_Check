@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+# Only publish the skill, distribution and maintenance files.
+*
+!.gitignore
+!README.md
+!build.py
+!jhpcn-2027-check/
+!jhpcn-2027-check/SKILL.md
+!jhpcn-2027-check.zip
